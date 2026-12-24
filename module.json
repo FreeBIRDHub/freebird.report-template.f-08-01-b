@@ -1,0 +1,99 @@
+{
+  "module_id": "freebird.report-template.f-08-01-b",
+  "module_type": "non_reference_report_template",
+  "dependency_types": {
+    "references": [
+      "freebird.non-reference-definition-extensions.finrep",
+      "freebird.non-reference-definitions.finrep",
+      "freebird.reference-definition-extensions.shared",
+      "freebird.reference-definitions.shared"
+    ],
+    "derived_from": []
+  },
+  "source_repo": "",
+  "source_commit": "",
+  "notes": [
+    "Non-reference rendering metadata for f-08-01-b."
+  ],
+  "artefacts": [
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item_to_header.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item_to_header.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_structure_item_to_header",
+      "row_selector": "rows selected by owning report table",
+      "rows_expected": 13,
+      "rows_written": 13,
+      "sha256": "96e947d79909582a013112db3691b4d02d08b1cc99c7e7d4c763af63008b217d"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_to_table.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_to_table.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_to_table",
+      "row_selector": "rows selected by owning report table",
+      "rows_expected": 1,
+      "rows_written": 1,
+      "sha256": "858ba86aeed7278e0c1a53599dd6d4ba51ae5db81d1ffc7f49b1e08a1a91bac5"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/header.csv",
+      "output_file": "artefacts/smcubes_artefacts/header.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "header",
+      "row_selector": "rows selected by owning report table",
+      "rows_expected": 9,
+      "rows_written": 9,
+      "sha256": "2a3d535b2931cb36d4dd10bf59b6a8a5eb4305905b63bf208d1137f73a2fdb6d"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/rendering_table.csv",
+      "output_file": "artefacts/smcubes_artefacts/rendering_table.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "rendering_table",
+      "row_selector": "rows selected by report table",
+      "rows_expected": 1,
+      "rows_written": 1,
+      "sha256": "e4f29a42fca9fc778a2aceb75c8fa50cdeecb212e7afce7392a8cdf4fd554182"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/table_cell.csv",
+      "output_file": "artefacts/smcubes_artefacts/table_cell.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "table_cell",
+      "row_selector": "rows selected by owning report table",
+      "rows_expected": 7,
+      "rows_written": 7,
+      "sha256": "15b34454683237ed29393089b6dbde22ef1db4e575e19e1fb52235dc6157cc7a"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/table_header.csv",
+      "output_file": "artefacts/smcubes_artefacts/table_header.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "table_header",
+      "row_selector": "rows selected by owning report table",
+      "rows_expected": 9,
+      "rows_written": 9,
+      "sha256": "5f18791cea211b0c6548fd9121b1761c7e31a60c84eb74b07a084e77ed058236"
+    }
+  ],
+  "version": "v1.3.0",
+  "dependency_versions": {
+    "freebird.non-reference-definition-extensions.finrep": "v1.3.0",
+    "freebird.non-reference-definitions.finrep": "v1.3.0",
+    "freebird.reference-definition-extensions.shared": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0"
+  },
+  "repository_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.report-template.f-08-01-b",
+    "branch": "v1.3.0",
+    "path": "."
+  },
+  "extracted_from": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.workspace.finrep-all",
+    "branch": "main",
+    "commit": "d4c647d528d5ed63bc58ab8df835f6524355a42e",
+    "path": "modules/freebird.report-template.f-08-01-b"
+  },
+  "artefact_paths": "module"
+}
